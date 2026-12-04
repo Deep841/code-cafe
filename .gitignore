@@ -4,3 +4,4 @@ __pycache__/
 code_context.db
 sample_repo/
 .DS_Store
+.vscode/

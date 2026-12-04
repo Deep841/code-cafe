@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+code_context.db
+sample_repo/
+.DS_Store
